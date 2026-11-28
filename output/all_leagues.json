@@ -8548,11 +8548,11 @@
         },
         "id": 560652,
         "utcDate": "2026-11-28T15:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T01:32:01Z",
+        "lastUpdated": "2026-11-28T16:56:43Z",
         "homeTeam": {
           "id": 341,
           "name": "Leeds United FC",
@@ -8568,21 +8568,109 @@
           "crest": "https://crests.football-data.org/1076.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 3,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11520,
+            "name": "Paul Tierney",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 40,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 341,
+              "name": "Leeds United FC"
+            },
+            "scorer": {
+              "id": "espn-197717",
+              "name": "Dominic Calvert-Lewin"
+            },
+            "assist": {
+              "id": "espn-251658",
+              "name": "Sean Longstaff"
+            }
+          },
+          {
+            "minute": 45,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 341,
+              "name": "Leeds United FC"
+            },
+            "scorer": {
+              "id": "espn-251658",
+              "name": "Sean Longstaff"
+            },
+            "assist": {
+              "id": "espn-241317",
+              "name": "Ethan Ampadu"
+            }
+          },
+          {
+            "minute": 66,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 341,
+              "name": "Leeds United FC"
+            },
+            "scorer": {
+              "id": "espn-251658",
+              "name": "Sean Longstaff"
+            },
+            "assist": {
+              "id": "espn-250166",
+              "name": "Gabriel Gudmundsson"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 46,
+            "injuryTime": null,
+            "team": {
+              "id": 1076,
+              "name": "Coventry City FC"
+            },
+            "player": {
+              "id": "espn-206172",
+              "name": "Jay Da Silva"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 56,
+            "injuryTime": null,
+            "team": {
+              "id": 341,
+              "name": "Leeds United FC"
+            },
+            "player": {
+              "id": "espn-243408",
+              "name": "Jayden Bogle"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -8607,11 +8695,11 @@
         },
         "id": 560655,
         "utcDate": "2026-11-28T15:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:30Z",
+        "lastUpdated": "2026-11-28T16:59:23Z",
         "homeTeam": {
           "id": 66,
           "name": "Manchester United FC",
@@ -8627,21 +8715,152 @@
           "crest": "https://crests.football-data.org/402.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 4
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 2
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11446,
+            "name": "Robert Jones",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 19,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 402,
+              "name": "Brentford FC"
+            },
+            "scorer": {
+              "id": "espn-138924",
+              "name": "Callum Wilson"
+            },
+            "assist": {
+              "id": "espn-315530",
+              "name": "Dango Ouattara"
+            }
+          },
+          {
+            "minute": 32,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 402,
+              "name": "Brentford FC"
+            },
+            "scorer": {
+              "id": "espn-138924",
+              "name": "Callum Wilson"
+            },
+            "assist": {
+              "id": "espn-315530",
+              "name": "Dango Ouattara"
+            }
+          },
+          {
+            "minute": 82,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 402,
+              "name": "Brentford FC"
+            },
+            "scorer": {
+              "id": "espn-206173",
+              "name": "Kristoffer Ajer"
+            },
+            "assist": {
+              "id": "espn-315530",
+              "name": "Dango Ouattara"
+            }
+          },
+          {
+            "minute": 90,
+            "injuryTime": 1,
+            "type": "REGULAR",
+            "team": {
+              "id": 402,
+              "name": "Brentford FC"
+            },
+            "scorer": {
+              "id": "espn-310958",
+              "name": "Kevin Schade"
+            },
+            "assist": {
+              "id": "espn-356640",
+              "name": "Michael Kayode"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 35,
+            "injuryTime": null,
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "player": {
+              "id": "espn-233937",
+              "name": "Lisandro Martínez"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 49,
+            "injuryTime": null,
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "player": {
+              "id": "espn-340206",
+              "name": "Leny Yoro"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 86,
+            "injuryTime": null,
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "player": {
+              "id": "espn-157073",
+              "name": "Harry Maguire"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 3,
+            "team": {
+              "id": 402,
+              "name": "Brentford FC"
+            },
+            "player": {
+              "id": "espn-231049",
+              "name": "Fábio Carvalho"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -8666,11 +8885,11 @@
         },
         "id": 560653,
         "utcDate": "2026-11-28T17:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T01:32:02Z",
+        "lastUpdated": "2026-11-28T19:28:43Z",
         "homeTeam": {
           "id": 349,
           "name": "Ipswich Town FC",
@@ -8686,21 +8905,188 @@
           "crest": "https://crests.football-data.org/58.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11405,
+            "name": "Michael Salisbury",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 16,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 58,
+              "name": "Aston Villa FC"
+            },
+            "scorer": {
+              "id": "espn-382839",
+              "name": "Alysson"
+            },
+            "assist": {
+              "id": "espn-386992",
+              "name": "Johan Manzambi"
+            }
+          },
+          {
+            "minute": 18,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 349,
+              "name": "Ipswich Town FC"
+            },
+            "scorer": {
+              "id": "espn-322654",
+              "name": "Emersonn"
+            },
+            "assist": null
+          },
+          {
+            "minute": 26,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 58,
+              "name": "Aston Villa FC"
+            },
+            "scorer": {
+              "id": "espn-301524",
+              "name": "João Gomes"
+            },
+            "assist": {
+              "id": "espn-251100",
+              "name": "Pau Torres"
+            }
+          },
+          {
+            "minute": 56,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 349,
+              "name": "Ipswich Town FC"
+            },
+            "scorer": {
+              "id": "espn-283086",
+              "name": "Leif Davis"
+            },
+            "assist": {
+              "id": "espn-20975",
+              "name": "Julio Enciso"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 1,
+            "injuryTime": null,
+            "team": {
+              "id": 58,
+              "name": "Aston Villa FC"
+            },
+            "player": {
+              "id": "espn-250936",
+              "name": "Boubacar Kamara"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 9,
+            "injuryTime": null,
+            "team": {
+              "id": 58,
+              "name": "Aston Villa FC"
+            },
+            "player": {
+              "id": "espn-382839",
+              "name": "Alysson"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 38,
+            "injuryTime": null,
+            "team": {
+              "id": 58,
+              "name": "Aston Villa FC"
+            },
+            "player": {
+              "id": "espn-301524",
+              "name": "João Gomes"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 55,
+            "injuryTime": null,
+            "team": {
+              "id": 58,
+              "name": "Aston Villa FC"
+            },
+            "player": {
+              "id": "espn-162843",
+              "name": "John McGinn"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 69,
+            "injuryTime": null,
+            "team": {
+              "id": 349,
+              "name": "Ipswich Town FC"
+            },
+            "player": {
+              "id": "espn-322654",
+              "name": "Emersonn"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 84,
+            "injuryTime": null,
+            "team": {
+              "id": 58,
+              "name": "Aston Villa FC"
+            },
+            "player": {
+              "id": "espn-234698",
+              "name": "Matty Cash"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": null,
+            "team": {
+              "id": 349,
+              "name": "Ipswich Town FC"
+            },
+            "player": {
+              "id": "espn-222300",
+              "name": "Sasa Lukic"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -34177,11 +34563,11 @@
         },
         "id": 564760,
         "utcDate": "2026-11-28T13:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:29Z",
+        "lastUpdated": "2026-11-28T15:04:11Z",
         "homeTeam": {
           "id": 90,
           "name": "Real Betis Balompié",
@@ -34197,21 +34583,127 @@
           "crest": "https://crests.football-data.org/87.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 129443,
+            "name": "Luis Bestard Servera",
+            "type": "REFEREE",
+            "nationality": "Spain"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 72,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 87,
+              "name": "Rayo Vallecano de Madrid"
+            },
+            "scorer": {
+              "id": "espn-260740",
+              "name": "Jorge de Frutos"
+            },
+            "assist": {
+              "id": "espn-264197",
+              "name": "Isi Palazón"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 19,
+            "injuryTime": null,
+            "team": {
+              "id": 87,
+              "name": "Rayo Vallecano de Madrid"
+            },
+            "player": {
+              "id": "espn-276652",
+              "name": "Sergio Camello"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 45,
+            "injuryTime": null,
+            "team": {
+              "id": 90,
+              "name": "Real Betis Balompié"
+            },
+            "player": {
+              "id": "espn-269655",
+              "name": "Junior Firpo"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 66,
+            "injuryTime": null,
+            "team": {
+              "id": 90,
+              "name": "Real Betis Balompié"
+            },
+            "player": {
+              "id": "espn-143564",
+              "name": "Isco"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 75,
+            "injuryTime": null,
+            "team": {
+              "id": 87,
+              "name": "Rayo Vallecano de Madrid"
+            },
+            "player": {
+              "id": "espn-203711",
+              "name": "Unai López"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 78,
+            "injuryTime": null,
+            "team": {
+              "id": 90,
+              "name": "Real Betis Balompié"
+            },
+            "player": {
+              "id": "espn-300912",
+              "name": "Abde Ezzalzouli"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 86,
+            "injuryTime": null,
+            "team": {
+              "id": 90,
+              "name": "Real Betis Balompié"
+            },
+            "player": {
+              "id": "espn-322908",
+              "name": "Nelson Deossa"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -34236,11 +34728,11 @@
         },
         "id": 564767,
         "utcDate": "2026-11-28T15:15:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:29Z",
+        "lastUpdated": "2026-11-28T17:18:03Z",
         "homeTeam": {
           "id": 84,
           "name": "Málaga CF",
@@ -34256,21 +34748,191 @@
           "crest": "https://crests.football-data.org/77.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 3,
+            "away": 4
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 4
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 207048,
+            "name": "Miguel Ortiz Arias",
+            "type": "REFEREE",
+            "nationality": "Spain"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 27,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 77,
+              "name": "Athletic Club"
+            },
+            "scorer": {
+              "id": "espn-291616",
+              "name": "Oihan Sancet"
+            },
+            "assist": {
+              "id": "espn-312146",
+              "name": "Nico Williams"
+            }
+          },
+          {
+            "minute": 34,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 77,
+              "name": "Athletic Club"
+            },
+            "scorer": {
+              "id": "espn-209579",
+              "name": "Álex Berenguer"
+            },
+            "assist": null
+          },
+          {
+            "minute": 36,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 84,
+              "name": "Málaga CF"
+            },
+            "scorer": {
+              "id": "espn-274971",
+              "name": "Jens Cajuste"
+            },
+            "assist": {
+              "id": "espn-297828",
+              "name": "David Larrubia"
+            }
+          },
+          {
+            "minute": 38,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 77,
+              "name": "Athletic Club"
+            },
+            "scorer": {
+              "id": "espn-312146",
+              "name": "Nico Williams"
+            },
+            "assist": {
+              "id": "espn-214412",
+              "name": "Iñaki Williams"
+            }
+          },
+          {
+            "minute": 44,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 77,
+              "name": "Athletic Club"
+            },
+            "scorer": {
+              "id": "espn-362572",
+              "name": "Hugo Rincón"
+            },
+            "assist": null
+          },
+          {
+            "minute": 49,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 84,
+              "name": "Málaga CF"
+            },
+            "scorer": {
+              "id": "espn-373542",
+              "name": "Adrián Niño"
+            },
+            "assist": null
+          },
+          {
+            "minute": 82,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 84,
+              "name": "Málaga CF"
+            },
+            "scorer": {
+              "id": "espn-373542",
+              "name": "Adrián Niño"
+            },
+            "assist": null
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 24,
+            "injuryTime": null,
+            "team": {
+              "id": 77,
+              "name": "Athletic Club"
+            },
+            "player": {
+              "id": "espn-157708",
+              "name": "Iñigo Ruiz de Galarreta"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 78,
+            "injuryTime": null,
+            "team": {
+              "id": 77,
+              "name": "Athletic Club"
+            },
+            "player": {
+              "id": "espn-276996",
+              "name": "Robert Navarro"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 2,
+            "team": {
+              "id": 77,
+              "name": "Athletic Club"
+            },
+            "player": {
+              "id": "espn-312146",
+              "name": "Nico Williams"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 2,
+            "team": {
+              "id": 84,
+              "name": "Málaga CF"
+            },
+            "player": {
+              "id": "espn-350947",
+              "name": "Diego Murillo"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -34295,11 +34957,11 @@
         },
         "id": 564759,
         "utcDate": "2026-11-28T17:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:29Z",
+        "lastUpdated": "2026-11-28T19:30:19Z",
         "homeTeam": {
           "id": 285,
           "name": "Elche CF",
@@ -34315,21 +34977,183 @@
           "crest": "https://crests.football-data.org/78.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 3
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 3
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 214410,
+            "name": "Alejandro Quintero González",
+            "type": "REFEREE",
+            "nationality": "Spain"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 5,
+            "injuryTime": null,
+            "type": "PENALTY",
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "scorer": {
+              "id": "espn-166396",
+              "name": "Alejandro Grimaldo"
+            },
+            "assist": null
+          },
+          {
+            "minute": 7,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "scorer": {
+              "id": "espn-274197",
+              "name": "Lee Kang-In"
+            },
+            "assist": null
+          },
+          {
+            "minute": 26,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 285,
+              "name": "Elche CF"
+            },
+            "scorer": {
+              "id": "espn-340677",
+              "name": "Martim Neto"
+            },
+            "assist": null
+          },
+          {
+            "minute": 41,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "scorer": {
+              "id": "espn-277206",
+              "name": "Julián Álvarez"
+            },
+            "assist": {
+              "id": "espn-297373",
+              "name": "Álex Baena"
+            }
+          },
+          {
+            "minute": 48,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 285,
+              "name": "Elche CF"
+            },
+            "scorer": {
+              "id": "espn-371608",
+              "name": "Buba Sangaré"
+            },
+            "assist": null
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 43,
+            "injuryTime": null,
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "player": {
+              "id": "espn-332613",
+              "name": "Marc Pubill"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 54,
+            "injuryTime": null,
+            "team": {
+              "id": 285,
+              "name": "Elche CF"
+            },
+            "player": {
+              "id": "espn-371608",
+              "name": "Buba Sangaré"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 67,
+            "injuryTime": null,
+            "team": {
+              "id": 285,
+              "name": "Elche CF"
+            },
+            "player": {
+              "id": "espn-323286",
+              "name": "Roy Revivo"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 85,
+            "injuryTime": null,
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "player": {
+              "id": "espn-166396",
+              "name": "Alejandro Grimaldo"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": null,
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "player": {
+              "id": "espn-206474",
+              "name": "Marcos Llorente"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 3,
+            "team": {
+              "id": 285,
+              "name": "Elche CF"
+            },
+            "player": {
+              "id": "espn-194553",
+              "name": "Ezequiel Ponce"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -34388,7 +35212,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 207113,
+            "name": "César Soto Grado",
+            "type": "REFEREE",
+            "nationality": "Spain"
+          }
+        ]
       },
       {
         "area": {
@@ -64825,7 +65656,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 57515,
+            "name": "Sören Storks",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -64884,7 +65722,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 57527,
+            "name": "Timo Gerach",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -64943,7 +65788,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 58466,
+            "name": "Florian Exner",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -65002,7 +65854,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 15746,
+            "name": "Bastian Dankert",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -65061,7 +65920,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 9567,
+            "name": "Sascha Stegemann",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -97159,7 +98025,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 188502,
+            "name": "Kevin Bonacina",
+            "type": "REFEREE",
+            "nationality": "Italy"
+          }
+        ]
       },
       {
         "area": {
@@ -97218,7 +98091,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11053,
+            "name": "Daniele Chiffi",
+            "type": "REFEREE",
+            "nationality": "Italy"
+          }
+        ]
       },
       {
         "area": {
@@ -97277,7 +98157,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 57842,
+            "name": "Giovanni Ayroldi",
+            "type": "REFEREE",
+            "nationality": "Italy"
+          }
+        ]
       },
       {
         "area": {
@@ -128820,11 +129707,11 @@
         },
         "id": 559612,
         "utcDate": "2026-11-28T16:15:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:29Z",
+        "lastUpdated": "2026-11-28T18:15:38Z",
         "homeTeam": {
           "id": 532,
           "name": "Angers SCO",
@@ -128840,21 +129727,171 @@
           "crest": "https://crests.football-data.org/546.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 5
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 57087,
+            "name": "Romain Lissorgue",
+            "type": "REFEREE",
+            "nationality": "France"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 20,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 532,
+              "name": "Angers SCO"
+            },
+            "scorer": {
+              "id": "espn-301262",
+              "name": "Amine El Ouazzani"
+            },
+            "assist": null
+          },
+          {
+            "minute": 43,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "scorer": {
+              "id": "espn-308246",
+              "name": "Abdallah Sima"
+            },
+            "assist": null
+          },
+          {
+            "minute": 48,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 532,
+              "name": "Angers SCO"
+            },
+            "scorer": {
+              "id": "espn-301262",
+              "name": "Amine El Ouazzani"
+            },
+            "assist": {
+              "id": "espn-196234",
+              "name": "Branco van den Boomen"
+            }
+          },
+          {
+            "minute": 64,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "scorer": {
+              "id": "espn-308246",
+              "name": "Abdallah Sima"
+            },
+            "assist": {
+              "id": "espn-286011",
+              "name": "Saud Abdulhamid"
+            }
+          },
+          {
+            "minute": 70,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "scorer": {
+              "id": "espn-308246",
+              "name": "Abdallah Sima"
+            },
+            "assist": {
+              "id": "espn-233199",
+              "name": "Matthieu Udol"
+            }
+          },
+          {
+            "minute": 76,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "scorer": {
+              "id": "espn-308246",
+              "name": "Abdallah Sima"
+            },
+            "assist": {
+              "id": "espn-156898",
+              "name": "Florian Thauvin"
+            }
+          },
+          {
+            "minute": 81,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "scorer": {
+              "id": "espn-308246",
+              "name": "Abdallah Sima"
+            },
+            "assist": {
+              "id": "espn-215687",
+              "name": "Florian Sotoca"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 40,
+            "injuryTime": null,
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "player": {
+              "id": "espn-228557",
+              "name": "Amadou Haidara"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 54,
+            "injuryTime": null,
+            "team": {
+              "id": 532,
+              "name": "Angers SCO"
+            },
+            "player": {
+              "id": "espn-206993",
+              "name": "Haris Belkebla"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -128879,11 +129916,11 @@
         },
         "id": 559617,
         "utcDate": "2026-11-28T19:45:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T01:32:02Z",
+        "lastUpdated": "2026-11-28T19:54:50Z",
         "homeTeam": {
           "id": 535,
           "name": "Le Mans FC",
@@ -128899,11 +129936,11 @@
           "crest": "https://crests.football-data.org/521.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
             "home": null,
@@ -128913,7 +129950,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 57054,
+            "name": "Mathieu Vernice",
+            "type": "REFEREE",
+            "nationality": "France"
+          }
+        ]
       },
       {
         "area": {
@@ -128938,11 +129982,11 @@
         },
         "id": 559620,
         "utcDate": "2026-11-28T19:45:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:29Z",
+        "lastUpdated": "2026-11-28T19:54:18Z",
         "homeTeam": {
           "id": 522,
           "name": "OGC Nice",
@@ -128958,11 +130002,11 @@
           "crest": "https://crests.football-data.org/531.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
             "home": null,
@@ -128972,7 +130016,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 57062,
+            "name": "Aurélien Petit",
+            "type": "REFEREE",
+            "nationality": "France"
+          }
+        ]
       },
       {
         "area": {
@@ -128997,11 +130048,11 @@
         },
         "id": 559613,
         "utcDate": "2026-11-28T19:45:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:29Z",
+        "lastUpdated": "2026-11-28T19:50:35Z",
         "homeTeam": {
           "id": 533,
           "name": "Le Havre AC",
@@ -129017,11 +130068,11 @@
           "crest": "https://crests.football-data.org/576.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
             "home": null,
@@ -129031,7 +130082,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 76682,
+            "name": "Geoffrey Kubler",
+            "type": "REFEREE",
+            "nationality": "France"
+          }
+        ]
       },
       {
         "area": {
@@ -129056,11 +130114,11 @@
         },
         "id": 559614,
         "utcDate": "2026-11-28T19:45:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:29Z",
+        "lastUpdated": "2026-11-28T19:54:19Z",
         "homeTeam": {
           "id": 524,
           "name": "Paris Saint-Germain FC",
@@ -129076,11 +130134,11 @@
           "crest": "https://crests.football-data.org/525.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
             "home": null,
@@ -129090,7 +130148,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 57088,
+            "name": "Bastien Dechepy",
+            "type": "REFEREE",
+            "nationality": "France"
+          }
+        ]
       },
       {
         "area": {
@@ -157907,11 +158972,11 @@
         },
         "id": 567357,
         "utcDate": "2026-11-28T15:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:30Z",
+        "lastUpdated": "2026-11-28T17:30:51Z",
         "homeTeam": {
           "id": 583,
           "name": "Moreirense FC",
@@ -157927,21 +158992,141 @@
           "crest": "https://crests.football-data.org/5530.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 291275,
+            "name": "Luí­s Carlos Mateus Filipe",
+            "type": "REFEREE",
+            "nationality": "Portugal"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 38,
+            "injuryTime": null,
+            "type": "OWN",
+            "team": {
+              "id": 583,
+              "name": "Moreirense FC"
+            },
+            "scorer": {
+              "id": "espn-365774",
+              "name": "Gilberto Batista"
+            },
+            "assist": null
+          },
+          {
+            "minute": 64,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "scorer": {
+              "id": "espn-338644",
+              "name": "Brenner"
+            },
+            "assist": {
+              "id": "espn-403567",
+              "name": "Djé"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 86,
+            "injuryTime": null,
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "player": {
+              "id": "espn-306663",
+              "name": "Pedro Ferreira"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 86,
+            "injuryTime": null,
+            "team": {
+              "id": 583,
+              "name": "Moreirense FC"
+            },
+            "player": {
+              "id": "espn-394475",
+              "name": "Yan Maranhão"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 86,
+            "injuryTime": null,
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "player": {
+              "id": "espn-365558",
+              "name": "Ythallo"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 2,
+            "team": {
+              "id": 583,
+              "name": "Moreirense FC"
+            },
+            "player": {
+              "id": "espn-365774",
+              "name": "Gilberto Batista"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 3,
+            "team": {
+              "id": 583,
+              "name": "Moreirense FC"
+            },
+            "player": {
+              "id": "espn-301820",
+              "name": "Guilherme Liberato"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 5,
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "player": {
+              "id": "espn-271772",
+              "name": "Lucas Soares"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -157966,11 +159151,11 @@
         },
         "id": 567362,
         "utcDate": "2026-11-28T15:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:30Z",
+        "lastUpdated": "2026-11-28T17:30:51Z",
         "homeTeam": {
           "id": 712,
           "name": "FC Arouca",
@@ -157986,21 +159171,122 @@
           "crest": "https://crests.football-data.org/496.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 231221,
+            "name": "Diogo Rosa",
+            "type": "REFEREE",
+            "nationality": "Portugal"
+          }
+        ],
+        "goals": [],
+        "bookings": [
+          {
+            "minute": 3,
+            "injuryTime": null,
+            "team": {
+              "id": 712,
+              "name": "FC Arouca"
+            },
+            "player": {
+              "id": "espn-5334947",
+              "name": "Barbero"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 3,
+            "injuryTime": null,
+            "team": {
+              "id": 496,
+              "name": "Rio Ave FC"
+            },
+            "player": {
+              "id": "espn-360362",
+              "name": "Julien Lomboto"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 33,
+            "injuryTime": null,
+            "team": {
+              "id": 496,
+              "name": "Rio Ave FC"
+            },
+            "player": {
+              "id": "espn-306864",
+              "name": "Nelson Abbey"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 51,
+            "injuryTime": null,
+            "team": {
+              "id": 496,
+              "name": "Rio Ave FC"
+            },
+            "player": {
+              "id": "espn-353127",
+              "name": "Tamble"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 63,
+            "injuryTime": null,
+            "team": {
+              "id": 712,
+              "name": "FC Arouca"
+            },
+            "player": {
+              "id": "espn-284853",
+              "name": "Alfonso Trezza"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 86,
+            "injuryTime": null,
+            "team": {
+              "id": 712,
+              "name": "FC Arouca"
+            },
+            "player": {
+              "id": "espn-346774",
+              "name": "Lee Hyun-Ju"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": null,
+            "team": {
+              "id": 496,
+              "name": "Rio Ave FC"
+            },
+            "player": {
+              "id": "espn-278788",
+              "name": "Georgios Liavas"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -158025,11 +159311,11 @@
         },
         "id": 567364,
         "utcDate": "2026-11-28T18:00:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T01:32:02Z",
+        "lastUpdated": "2026-11-28T19:54:18Z",
         "homeTeam": {
           "id": 5527,
           "name": "Académico de Viseu FC",
@@ -158045,21 +159331,28 @@
           "crest": "https://crests.football-data.org/7822.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 176759,
+            "name": "Vitor Ferreira",
+            "type": "REFEREE",
+            "nationality": "Portugal"
+          }
+        ]
       },
       {
         "area": {
@@ -158118,7 +159411,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 176741,
+            "name": "Claudio Pereira",
+            "type": "REFEREE",
+            "nationality": null
+          }
+        ]
       },
       {
         "area": {
@@ -190457,11 +191757,11 @@
         },
         "id": 558825,
         "utcDate": "2026-11-28T15:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:29Z",
+        "lastUpdated": "2026-11-28T17:29:15Z",
         "homeTeam": {
           "id": 670,
           "name": "SBV Excelsior",
@@ -190477,21 +191777,62 @@
           "crest": "https://crests.football-data.org/1912.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 43899,
+            "name": "Danny Makkelie",
+            "type": "REFEREE",
+            "nationality": "Netherlands"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 79,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 670,
+              "name": "SBV Excelsior"
+            },
+            "scorer": {
+              "id": "espn-388327",
+              "name": "Aymen Sliti"
+            },
+            "assist": {
+              "id": "espn-321905",
+              "name": "Ágúst Þorsteinsson"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 53,
+            "injuryTime": null,
+            "team": {
+              "id": 1912,
+              "name": "Telstar 1963"
+            },
+            "player": {
+              "id": "espn-352177",
+              "name": "Emirhan Demircan"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -190516,11 +191857,11 @@
         },
         "id": 558826,
         "utcDate": "2026-11-28T17:45:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-11-28T00:20:29Z",
+        "lastUpdated": "2026-11-28T19:42:03Z",
         "homeTeam": {
           "id": 674,
           "name": "PSV",
@@ -190536,21 +191877,93 @@
           "crest": "https://crests.football-data.org/718.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 4,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 43861,
+            "name": "Dennis Higler",
+            "type": "REFEREE",
+            "nationality": "Netherlands"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 30,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "scorer": {
+              "id": "espn-174496",
+              "name": "Filip Kostic"
+            },
+            "assist": null
+          },
+          {
+            "minute": 36,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "scorer": {
+              "id": "espn-340252",
+              "name": "Ruben Van Bommel"
+            },
+            "assist": {
+              "id": "espn-287279",
+              "name": "Sven Mijnans"
+            }
+          },
+          {
+            "minute": 82,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "scorer": {
+              "id": "espn-340252",
+              "name": "Ruben Van Bommel"
+            },
+            "assist": null
+          },
+          {
+            "minute": 90,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "scorer": {
+              "id": "espn-301279",
+              "name": "Kiliann Sildillia"
+            },
+            "assist": {
+              "id": "espn-405673",
+              "name": "Ayoni Santos"
+            }
+          }
+        ],
+        "bookings": []
       },
       {
         "area": {
@@ -190609,7 +192022,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 56910,
+            "name": "Martin van den Kerkhof",
+            "type": "REFEREE",
+            "nationality": "Netherlands"
+          }
+        ]
       },
       {
         "area": {
