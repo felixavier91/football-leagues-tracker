@@ -10385,7 +10385,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-02T19:39:55Z",
+        "lastUpdated": "2026-12-02T20:00:11Z",
         "homeTeam": {
           "id": 64,
           "name": "Liverpool FC",
@@ -10401,10 +10401,10 @@
           "crest": "https://crests.football-data.org/71.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
+            "home": 1,
             "away": 0
           },
           "halfTime": {
@@ -10451,7 +10451,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-02T19:39:55Z",
+        "lastUpdated": "2026-12-02T20:00:11Z",
         "homeTeam": {
           "id": 322,
           "name": "Hull City AFC",
@@ -10517,7 +10517,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-02T19:39:55Z",
+        "lastUpdated": "2026-12-02T20:00:11Z",
         "homeTeam": {
           "id": 61,
           "name": "Chelsea FC",
@@ -10583,7 +10583,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-02T19:39:55Z",
+        "lastUpdated": "2026-12-02T20:00:11Z",
         "homeTeam": {
           "id": 65,
           "name": "Manchester City FC",
@@ -37251,11 +37251,11 @@
         },
         "id": 564855,
         "utcDate": "2026-12-02T18:00:00Z",
-        "status": "IN_PLAY",
+        "status": "FINISHED",
         "matchday": 23,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-02T19:39:55Z",
+        "lastUpdated": "2026-12-02T19:58:03Z",
         "homeTeam": {
           "id": 92,
           "name": "Real Sociedad de Fútbol",
@@ -37275,7 +37275,7 @@
           "duration": "REGULAR",
           "fullTime": {
             "home": 0,
-            "away": 3
+            "away": 4
           },
           "halfTime": {
             "home": 0,
@@ -37291,6 +37291,127 @@
             "name": "José Sánchez Martínez",
             "type": "REFEREE",
             "nationality": "Spain"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 51,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "scorer": {
+              "id": "espn-285150",
+              "name": "Eduardo Camavinga"
+            },
+            "assist": {
+              "id": "espn-402479",
+              "name": "Yan Diomande"
+            }
+          },
+          {
+            "minute": 65,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "scorer": {
+              "id": "espn-169438",
+              "name": "Antonio Rüdiger"
+            },
+            "assist": {
+              "id": "espn-310452",
+              "name": "Arda Güler"
+            }
+          },
+          {
+            "minute": 71,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "scorer": {
+              "id": "espn-310452",
+              "name": "Arda Güler"
+            },
+            "assist": null
+          },
+          {
+            "minute": 76,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "scorer": {
+              "id": "espn-252107",
+              "name": "Vinícius Júnior"
+            },
+            "assist": {
+              "id": "espn-310452",
+              "name": "Arda Güler"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 36,
+            "injuryTime": null,
+            "team": {
+              "id": 92,
+              "name": "Real Sociedad de Fútbol"
+            },
+            "player": {
+              "id": "espn-363039",
+              "name": "Héctor Fort"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 59,
+            "injuryTime": null,
+            "team": {
+              "id": 92,
+              "name": "Real Sociedad de Fútbol"
+            },
+            "player": {
+              "id": "espn-235693",
+              "name": "Igor Zubeldia"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 68,
+            "injuryTime": null,
+            "team": {
+              "id": 92,
+              "name": "Real Sociedad de Fútbol"
+            },
+            "player": {
+              "id": "espn-366885",
+              "name": "Jon Martín"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 3,
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "player": {
+              "id": "espn-265919",
+              "name": "Aurélien Tchouaméni"
+            },
+            "card": "YELLOW"
           }
         ]
       },
