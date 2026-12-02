@@ -37962,11 +37962,11 @@
         },
         "id": 564855,
         "utcDate": "2026-12-02T18:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 23,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-02T00:20:33Z",
+        "lastUpdated": "2026-12-02T19:58:03Z",
         "homeTeam": {
           "id": 92,
           "name": "Real Sociedad de Fútbol",
@@ -37982,15 +37982,15 @@
           "crest": "https://crests.football-data.org/86.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 4
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
@@ -38149,11 +38149,11 @@
         },
         "id": 564857,
         "utcDate": "2026-12-02T20:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 23,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-02T00:20:33Z",
+        "lastUpdated": "2026-12-02T22:34:18Z",
         "homeTeam": {
           "id": 81,
           "name": "FC Barcelona",
@@ -38169,15 +38169,15 @@
           "crest": "https://crests.football-data.org/78.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 1
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         "odds": {
@@ -38189,6 +38189,110 @@
             "name": "José Munuera Montero",
             "type": "REFEREE",
             "nationality": "Spain"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 27,
+            "injuryTime": null,
+            "type": "PENALTY",
+            "team": {
+              "id": 81,
+              "name": "FC Barcelona"
+            },
+            "scorer": {
+              "id": "espn-231050",
+              "name": "Raphinha"
+            },
+            "assist": null
+          },
+          {
+            "minute": 50,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 81,
+              "name": "FC Barcelona"
+            },
+            "scorer": {
+              "id": "espn-362150",
+              "name": "Lamine Yamal"
+            },
+            "assist": {
+              "id": "espn-227765",
+              "name": "Dani Olmo"
+            }
+          },
+          {
+            "minute": 88,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "scorer": {
+              "id": "espn-273499",
+              "name": "Jonathan David"
+            },
+            "assist": {
+              "id": "espn-277206",
+              "name": "Julián Álvarez"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 32,
+            "injuryTime": null,
+            "team": {
+              "id": 81,
+              "name": "FC Barcelona"
+            },
+            "player": {
+              "id": "espn-362150",
+              "name": "Lamine Yamal"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 48,
+            "injuryTime": null,
+            "team": {
+              "id": 81,
+              "name": "FC Barcelona"
+            },
+            "player": {
+              "id": "espn-312015",
+              "name": "Gerard Martín"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": null,
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "player": {
+              "id": "espn-328289",
+              "name": "Arnau Ortiz"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": null,
+            "team": {
+              "id": 81,
+              "name": "FC Barcelona"
+            },
+            "player": {
+              "id": "espn-368992",
+              "name": "Pau Cubarsí"
+            },
+            "card": "YELLOW"
           }
         ]
       },
