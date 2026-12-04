@@ -38407,7 +38407,7 @@
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-04T20:39:39Z",
+        "lastUpdated": "2026-12-04T21:29:47Z",
         "homeTeam": {
           "id": 263,
           "name": "Deportivo Alavés",
@@ -38423,15 +38423,15 @@
           "crest": "https://crests.football-data.org/80.png"
         },
         "score": {
-          "winner": "HOME_TEAM",
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
             "home": 1,
-            "away": 0
+            "away": 1
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
           }
         },
         "odds": {
@@ -69779,11 +69779,11 @@
         },
         "id": 565882,
         "utcDate": "2026-12-04T19:30:00Z",
-        "status": "IN_PLAY",
+        "status": "FINISHED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-04T20:39:39Z",
+        "lastUpdated": "2026-12-04T21:29:14Z",
         "homeTeam": {
           "id": 5,
           "name": "FC Bayern München",
@@ -69819,6 +69819,66 @@
             "name": "Christian Dingert",
             "type": "REFEREE",
             "nationality": "Germany"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 11,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 5,
+              "name": "FC Bayern München"
+            },
+            "scorer": {
+              "id": "espn-286831",
+              "name": "Michael Olise"
+            },
+            "assist": {
+              "id": "espn-402841",
+              "name": "Lennart Karl"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 76,
+            "injuryTime": null,
+            "team": {
+              "id": 29,
+              "name": "SC Paderborn 07"
+            },
+            "player": {
+              "id": "espn-364892",
+              "name": "Mattes Hansen"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 85,
+            "injuryTime": null,
+            "team": {
+              "id": 5,
+              "name": "FC Bayern München"
+            },
+            "player": {
+              "id": "espn-286831",
+              "name": "Michael Olise"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 3,
+            "team": {
+              "id": 5,
+              "name": "FC Bayern München"
+            },
+            "player": {
+              "id": "espn-276329",
+              "name": "Josip Stanisic"
+            },
+            "card": "YELLOW"
           }
         ]
       },
@@ -102982,7 +103042,7 @@
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-04T20:38:35Z",
+        "lastUpdated": "2026-12-04T21:30:50Z",
         "homeTeam": {
           "id": 103,
           "name": "Bologna FC 1909",
@@ -135591,7 +135651,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-04T20:38:35Z",
+        "lastUpdated": "2026-12-04T21:30:18Z",
         "homeTeam": {
           "id": 511,
           "name": "Toulouse FC",
@@ -165643,7 +165703,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-04T20:40:43Z",
+        "lastUpdated": "2026-12-04T21:15:55Z",
         "homeTeam": {
           "id": 498,
           "name": "Sporting Clube de Portugal",
@@ -165659,15 +165719,15 @@
           "crest": "https://crests.football-data.org/5575.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
-            "away": 0
+            "home": 1,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           }
         },
         "odds": {
@@ -198948,11 +199008,11 @@
         },
         "id": 558812,
         "utcDate": "2026-12-04T19:00:00Z",
-        "status": "IN_PLAY",
+        "status": "FINISHED",
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-04T20:40:11Z",
+        "lastUpdated": "2026-12-04T21:00:59Z",
         "homeTeam": {
           "id": 1912,
           "name": "Telstar 1963",
@@ -198968,10 +199028,10 @@
           "crest": "https://crests.football-data.org/677.png"
         },
         "score": {
-          "winner": "AWAY_TEAM",
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
+            "home": 1,
             "away": 1
           },
           "halfTime": {
@@ -198988,6 +199048,96 @@
             "name": "Marc Nagtegaal",
             "type": "REFEREE",
             "nationality": "Netherlands"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 33,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 677,
+              "name": "FC Groningen"
+            },
+            "scorer": {
+              "id": "espn-289883",
+              "name": "Brynjólfur Willumsson"
+            },
+            "assist": {
+              "id": "espn-218947",
+              "name": "Pelle Clement"
+            }
+          },
+          {
+            "minute": 76,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 1912,
+              "name": "Telstar 1963"
+            },
+            "scorer": {
+              "id": "espn-324448",
+              "name": "Rui Mendes"
+            },
+            "assist": {
+              "id": "espn-356706",
+              "name": "Abdelnour Soualhia"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 19,
+            "injuryTime": null,
+            "team": {
+              "id": 1912,
+              "name": "Telstar 1963"
+            },
+            "player": {
+              "id": "espn-388723",
+              "name": "Isaiah Ahmed"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 38,
+            "injuryTime": null,
+            "team": {
+              "id": 677,
+              "name": "FC Groningen"
+            },
+            "player": {
+              "id": "espn-371412",
+              "name": "Wouter Prins"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 86,
+            "injuryTime": null,
+            "team": {
+              "id": 677,
+              "name": "FC Groningen"
+            },
+            "player": {
+              "id": "espn-351290",
+              "name": "Thom Van Bergen"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 4,
+            "team": {
+              "id": 1912,
+              "name": "Telstar 1963"
+            },
+            "player": {
+              "id": "espn-306553",
+              "name": "Ar'jany Martha"
+            },
+            "card": "YELLOW"
           }
         ]
       },
