@@ -11763,11 +11763,11 @@
         },
         "id": 560676,
         "utcDate": "2026-12-05T12:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:29Z",
+        "lastUpdated": "2026-12-05T14:32:43Z",
         "homeTeam": {
           "id": 61,
           "name": "Chelsea FC",
@@ -11783,21 +11783,197 @@
           "crest": "https://crests.football-data.org/64.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 3,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11430,
+            "name": "Simon Hooper",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 17,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 61,
+              "name": "Chelsea FC"
+            },
+            "scorer": {
+              "id": "espn-289877",
+              "name": "Moisés Caicedo"
+            },
+            "assist": {
+              "id": "espn-256115",
+              "name": "Pedro Neto"
+            }
+          },
+          {
+            "minute": 82,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 61,
+              "name": "Chelsea FC"
+            },
+            "scorer": {
+              "id": "espn-304871",
+              "name": "Emmanuel Emegha"
+            },
+            "assist": null
+          },
+          {
+            "minute": 87,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 61,
+              "name": "Chelsea FC"
+            },
+            "scorer": {
+              "id": "espn-376481",
+              "name": "Estêvão"
+            },
+            "assist": {
+              "id": "espn-289877",
+              "name": "Moisés Caicedo"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 13,
+            "injuryTime": null,
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "player": {
+              "id": "espn-270821",
+              "name": "Ronald Araujo"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 27,
+            "injuryTime": null,
+            "team": {
+              "id": 61,
+              "name": "Chelsea FC"
+            },
+            "player": {
+              "id": "espn-296410",
+              "name": "Levi Colwill"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 32,
+            "injuryTime": null,
+            "team": {
+              "id": 61,
+              "name": "Chelsea FC"
+            },
+            "player": {
+              "id": "espn-296395",
+              "name": "Cole Palmer"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 33,
+            "injuryTime": null,
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "player": {
+              "id": "espn-249299",
+              "name": "Alexis Mac Allister"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 51,
+            "injuryTime": null,
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "player": {
+              "id": "espn-328238",
+              "name": "Bradley Barcola"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 60,
+            "injuryTime": null,
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "player": {
+              "id": "espn-328238",
+              "name": "Bradley Barcola"
+            },
+            "card": "RED"
+          },
+          {
+            "minute": 85,
+            "injuryTime": null,
+            "team": {
+              "id": 61,
+              "name": "Chelsea FC"
+            },
+            "player": {
+              "id": "espn-158626",
+              "name": "Emiliano Martínez"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 85,
+            "injuryTime": null,
+            "team": {
+              "id": 61,
+              "name": "Chelsea FC"
+            },
+            "player": {
+              "id": "espn-304871",
+              "name": "Emmanuel Emegha"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 86,
+            "injuryTime": null,
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "player": {
+              "id": "espn-397545",
+              "name": "Víctor Muñoz"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -11822,11 +11998,11 @@
         },
         "id": 560673,
         "utcDate": "2026-12-05T15:00:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:29Z",
+        "lastUpdated": "2026-12-05T15:05:47Z",
         "homeTeam": {
           "id": 66,
           "name": "Manchester United FC",
@@ -11842,11 +12018,11 @@
           "crest": "https://crests.football-data.org/1076.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
             "home": null,
@@ -11856,7 +12032,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11423,
+            "name": "Andy Madley",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -11881,11 +12064,11 @@
         },
         "id": 560674,
         "utcDate": "2026-12-05T15:00:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:29Z",
+        "lastUpdated": "2026-12-05T15:16:27Z",
         "homeTeam": {
           "id": 341,
           "name": "Leeds United FC",
@@ -11901,11 +12084,11 @@
           "crest": "https://crests.football-data.org/349.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           },
           "halfTime": {
             "home": null,
@@ -11915,7 +12098,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 14701,
+            "name": "Joshua Smith",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -11940,11 +12130,11 @@
         },
         "id": 560678,
         "utcDate": "2026-12-05T15:00:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:29Z",
+        "lastUpdated": "2026-12-05T15:16:27Z",
         "homeTeam": {
           "id": 1044,
           "name": "AFC Bournemouth",
@@ -11960,11 +12150,11 @@
           "crest": "https://crests.football-data.org/322.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
             "home": null,
@@ -11974,7 +12164,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11327,
+            "name": "John Brooks",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -11999,11 +12196,11 @@
         },
         "id": 560679,
         "utcDate": "2026-12-05T15:00:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:29Z",
+        "lastUpdated": "2026-12-05T15:16:27Z",
         "homeTeam": {
           "id": 58,
           "name": "Aston Villa FC",
@@ -12019,11 +12216,11 @@
           "crest": "https://crests.football-data.org/354.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
             "home": null,
@@ -12033,7 +12230,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11494,
+            "name": "Stuart Attwell",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -38626,11 +38830,11 @@
         },
         "id": 564772,
         "utcDate": "2026-12-05T13:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T01:32:00Z",
+        "lastUpdated": "2026-12-05T15:00:27Z",
         "homeTeam": {
           "id": 5335,
           "name": "Real Racing Club de Santander",
@@ -38646,21 +38850,106 @@
           "crest": "https://crests.football-data.org/560.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 15628,
+            "name": "Ricardo de Burgos",
+            "type": "REFEREE",
+            "nationality": "Spain"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 26,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 5335,
+              "name": "Real Racing Club de Santander"
+            },
+            "scorer": {
+              "id": "espn-125383",
+              "name": "Sergio Canales"
+            },
+            "assist": {
+              "id": "espn-417258",
+              "name": "Iker Luque"
+            }
+          },
+          {
+            "minute": 38,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 560,
+              "name": "RC Deportivo La Coruña"
+            },
+            "scorer": {
+              "id": "espn-275924",
+              "name": "Giacomo Quagliata"
+            },
+            "assist": {
+              "id": "espn-345489",
+              "name": "Marc Casadó"
+            }
+          },
+          {
+            "minute": 47,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 560,
+              "name": "RC Deportivo La Coruña"
+            },
+            "scorer": {
+              "id": "espn-122260",
+              "name": "Pierre-Emerick Aubameyang"
+            },
+            "assist": null
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 87,
+            "injuryTime": null,
+            "team": {
+              "id": 560,
+              "name": "RC Deportivo La Coruña"
+            },
+            "player": {
+              "id": "espn-188398",
+              "name": "José María Giménez"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 5,
+            "team": {
+              "id": 560,
+              "name": "RC Deportivo La Coruña"
+            },
+            "player": {
+              "id": "espn-312392",
+              "name": "Yeremay Hernández"
+            },
+            "card": "YELLOW"
+          }
+        ]
       },
       {
         "area": {
@@ -38719,7 +39008,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 206211,
+            "name": "Jesús Gil Manzano",
+            "type": "REFEREE",
+            "nationality": "Spain"
+          }
+        ]
       },
       {
         "area": {
@@ -70062,11 +70358,11 @@
         },
         "id": 565875,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:28Z",
+        "lastUpdated": "2026-12-05T15:16:59Z",
         "homeTeam": {
           "id": 28,
           "name": "1. FC Union Berlin",
@@ -70082,11 +70378,11 @@
           "crest": "https://crests.football-data.org/7.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
           },
           "halfTime": {
             "home": null,
@@ -70096,7 +70392,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 57519,
+            "name": "Robert Schröder",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -70121,11 +70424,11 @@
         },
         "id": 565877,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:28Z",
+        "lastUpdated": "2026-12-05T15:16:26Z",
         "homeTeam": {
           "id": 3,
           "name": "Bayer 04 Leverkusen",
@@ -70141,11 +70444,11 @@
           "crest": "https://crests.football-data.org/18.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           },
           "halfTime": {
             "home": null,
@@ -70155,7 +70458,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 43943,
+            "name": "Tobias Stieler",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -70180,11 +70490,11 @@
         },
         "id": 565879,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:28Z",
+        "lastUpdated": "2026-12-05T15:16:27Z",
         "homeTeam": {
           "id": 721,
           "name": "RB Leipzig",
@@ -70200,11 +70510,11 @@
           "crest": "https://crests.football-data.org/15.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
           },
           "halfTime": {
             "home": null,
@@ -70214,7 +70524,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 15408,
+            "name": "Daniel Siebert",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -70239,11 +70556,11 @@
         },
         "id": 565881,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:28Z",
+        "lastUpdated": "2026-12-05T15:16:59Z",
         "homeTeam": {
           "id": 17,
           "name": "SC Freiburg",
@@ -70259,11 +70576,11 @@
           "crest": "https://crests.football-data.org/2.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
           },
           "halfTime": {
             "home": null,
@@ -70273,7 +70590,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 253,
+            "name": "Harm Osmers",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -70298,11 +70622,11 @@
         },
         "id": 565883,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:28Z",
+        "lastUpdated": "2026-12-05T15:16:27Z",
         "homeTeam": {
           "id": 16,
           "name": "FC Augsburg",
@@ -70318,11 +70642,11 @@
           "crest": "https://crests.football-data.org/1.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
             "home": null,
@@ -70332,7 +70656,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 57512,
+            "name": "Tobias Reichel",
+            "type": "REFEREE",
+            "nationality": "Germany"
+          }
+        ]
       },
       {
         "area": {
@@ -103357,11 +103688,11 @@
         },
         "id": 558507,
         "utcDate": "2026-12-05T14:00:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:29Z",
+        "lastUpdated": "2026-12-05T15:16:59Z",
         "homeTeam": {
           "id": 5911,
           "name": "AC Monza",
@@ -103377,21 +103708,28 @@
           "crest": "https://crests.football-data.org/7397.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 285240,
+            "name": "Edoardo Mazzoni",
+            "type": "REFEREE",
+            "nationality": "Italy"
+          }
+        ]
       },
       {
         "area": {
@@ -103450,7 +103788,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11119,
+            "name": "Livio Marinelli",
+            "type": "REFEREE",
+            "nationality": "Italy"
+          }
+        ]
       },
       {
         "area": {
@@ -136100,7 +136445,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 15548,
+            "name": "Jérôme Brisard",
+            "type": "REFEREE",
+            "nationality": "France"
+          }
+        ]
       },
       {
         "area": {
@@ -199735,7 +200087,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 56912,
+            "name": "Jeroen Manschot",
+            "type": "REFEREE",
+            "nationality": "Netherlands"
+          }
+        ]
       },
       {
         "area": {
