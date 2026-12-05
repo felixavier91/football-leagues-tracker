@@ -11763,11 +11763,11 @@
         },
         "id": 560676,
         "utcDate": "2026-12-05T12:30:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T14:32:43Z",
+        "lastUpdated": "2026-12-05T00:20:29Z",
         "homeTeam": {
           "id": 61,
           "name": "Chelsea FC",
@@ -11783,15 +11783,15 @@
           "crest": "https://crests.football-data.org/64.png"
         },
         "score": {
-          "winner": "HOME_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 3,
-            "away": 0
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 1,
-            "away": 0
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -11996,13 +11996,187 @@
           "currentMatchday": 14,
           "winner": null
         },
-        "id": 560674,
+        "id": 560673,
         "utcDate": "2026-12-05T15:00:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T16:59:55Z",
+        "lastUpdated": "2026-12-05T00:20:29Z",
+        "homeTeam": {
+          "id": 66,
+          "name": "Manchester United FC",
+          "shortName": "Man United",
+          "tla": "MUN",
+          "crest": "https://crests.football-data.org/66.png"
+        },
+        "awayTeam": {
+          "id": 1076,
+          "name": "Coventry City FC",
+          "shortName": "Coventry City",
+          "tla": "COV",
+          "crest": "https://crests.football-data.org/1076.png"
+        },
+        "score": {
+          "winner": null,
+          "duration": "REGULAR",
+          "fullTime": {
+            "home": null,
+            "away": null
+          },
+          "halfTime": {
+            "home": null,
+            "away": null
+          }
+        },
+        "odds": {
+          "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+        },
+        "referees": [
+          {
+            "id": 11423,
+            "name": "Andy Madley",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 8,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "scorer": {
+              "id": "espn-259902",
+              "name": "Matheus Cunha"
+            },
+            "assist": {
+              "id": "espn-124091",
+              "name": "Bruno Fernandes"
+            }
+          },
+          {
+            "minute": 10,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "scorer": {
+              "id": "espn-259902",
+              "name": "Matheus Cunha"
+            },
+            "assist": {
+              "id": "espn-124091",
+              "name": "Bruno Fernandes"
+            }
+          },
+          {
+            "minute": 30,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "scorer": {
+              "id": "espn-124091",
+              "name": "Bruno Fernandes"
+            },
+            "assist": {
+              "id": "espn-238902",
+              "name": "Diogo Dalot"
+            }
+          },
+          {
+            "minute": 53,
+            "injuryTime": null,
+            "type": "PENALTY",
+            "team": {
+              "id": 1076,
+              "name": "Coventry City FC"
+            },
+            "scorer": {
+              "id": "espn-286967",
+              "name": "Jack Rudoni"
+            },
+            "assist": null
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 67,
+            "injuryTime": null,
+            "team": {
+              "id": 1076,
+              "name": "Coventry City FC"
+            },
+            "player": {
+              "id": "espn-241093",
+              "name": "Ethan Pinnock"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 2,
+            "team": {
+              "id": 1076,
+              "name": "Coventry City FC"
+            },
+            "player": {
+              "id": "espn-236912",
+              "name": "Gustavo Hamer"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 5,
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "player": {
+              "id": "espn-366781",
+              "name": "Patrick Dorgu"
+            },
+            "card": "YELLOW"
+          }
+        ]
+      },
+      {
+        "area": {
+          "id": 2072,
+          "name": "England",
+          "code": "ENG",
+          "flag": "https://crests.football-data.org/770.svg"
+        },
+        "competition": {
+          "id": 2021,
+          "name": "Premier League",
+          "code": "PL",
+          "type": "LEAGUE",
+          "emblem": "https://crests.football-data.org/PL.png"
+        },
+        "season": {
+          "id": 2502,
+          "startDate": "2026-08-21",
+          "endDate": "2027-05-30",
+          "currentMatchday": 14,
+          "winner": null
+        },
+        "id": 560674,
+        "utcDate": "2026-12-05T15:00:00Z",
+        "status": "TIMED",
+        "matchday": 14,
+        "stage": "REGULAR_SEASON",
+        "group": null,
+        "lastUpdated": "2026-12-05T00:20:29Z",
         "homeTeam": {
           "id": 341,
           "name": "Leeds United FC",
@@ -12018,15 +12192,15 @@
           "crest": "https://crests.football-data.org/349.png"
         },
         "score": {
-          "winner": "HOME_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 2,
-            "away": 1
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 1,
-            "away": 0
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -12184,11 +12358,11 @@
         },
         "id": 560678,
         "utcDate": "2026-12-05T15:00:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T17:09:19Z",
+        "lastUpdated": "2026-12-05T00:20:29Z",
         "homeTeam": {
           "id": 1044,
           "name": "AFC Bournemouth",
@@ -12204,15 +12378,15 @@
           "crest": "https://crests.football-data.org/322.png"
         },
         "score": {
-          "winner": "AWAY_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
-            "away": 2
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -12321,11 +12495,11 @@
         },
         "id": 560679,
         "utcDate": "2026-12-05T15:00:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T17:01:31Z",
+        "lastUpdated": "2026-12-05T00:20:29Z",
         "homeTeam": {
           "id": 58,
           "name": "Aston Villa FC",
@@ -12341,15 +12515,15 @@
           "crest": "https://crests.football-data.org/354.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 3,
-            "away": 3
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 0,
-            "away": 3
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -12563,187 +12737,13 @@
           "currentMatchday": 14,
           "winner": null
         },
-        "id": 560673,
-        "utcDate": "2026-12-05T16:35:00Z",
-        "status": "FINISHED",
-        "matchday": 14,
-        "stage": "REGULAR_SEASON",
-        "group": null,
-        "lastUpdated": "2026-12-05T18:38:35Z",
-        "homeTeam": {
-          "id": 66,
-          "name": "Manchester United FC",
-          "shortName": "Man United",
-          "tla": "MUN",
-          "crest": "https://crests.football-data.org/66.png"
-        },
-        "awayTeam": {
-          "id": 1076,
-          "name": "Coventry City FC",
-          "shortName": "Coventry City",
-          "tla": "COV",
-          "crest": "https://crests.football-data.org/1076.png"
-        },
-        "score": {
-          "winner": "HOME_TEAM",
-          "duration": "REGULAR",
-          "fullTime": {
-            "home": 3,
-            "away": 1
-          },
-          "halfTime": {
-            "home": 3,
-            "away": 0
-          }
-        },
-        "odds": {
-          "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-        },
-        "referees": [
-          {
-            "id": 11423,
-            "name": "Andy Madley",
-            "type": "REFEREE",
-            "nationality": "England"
-          }
-        ],
-        "goals": [
-          {
-            "minute": 8,
-            "injuryTime": null,
-            "type": "REGULAR",
-            "team": {
-              "id": 66,
-              "name": "Manchester United FC"
-            },
-            "scorer": {
-              "id": "espn-259902",
-              "name": "Matheus Cunha"
-            },
-            "assist": {
-              "id": "espn-124091",
-              "name": "Bruno Fernandes"
-            }
-          },
-          {
-            "minute": 10,
-            "injuryTime": null,
-            "type": "REGULAR",
-            "team": {
-              "id": 66,
-              "name": "Manchester United FC"
-            },
-            "scorer": {
-              "id": "espn-259902",
-              "name": "Matheus Cunha"
-            },
-            "assist": {
-              "id": "espn-124091",
-              "name": "Bruno Fernandes"
-            }
-          },
-          {
-            "minute": 30,
-            "injuryTime": null,
-            "type": "REGULAR",
-            "team": {
-              "id": 66,
-              "name": "Manchester United FC"
-            },
-            "scorer": {
-              "id": "espn-124091",
-              "name": "Bruno Fernandes"
-            },
-            "assist": {
-              "id": "espn-238902",
-              "name": "Diogo Dalot"
-            }
-          },
-          {
-            "minute": 53,
-            "injuryTime": null,
-            "type": "PENALTY",
-            "team": {
-              "id": 1076,
-              "name": "Coventry City FC"
-            },
-            "scorer": {
-              "id": "espn-286967",
-              "name": "Jack Rudoni"
-            },
-            "assist": null
-          }
-        ],
-        "bookings": [
-          {
-            "minute": 67,
-            "injuryTime": null,
-            "team": {
-              "id": 1076,
-              "name": "Coventry City FC"
-            },
-            "player": {
-              "id": "espn-241093",
-              "name": "Ethan Pinnock"
-            },
-            "card": "YELLOW"
-          },
-          {
-            "minute": 90,
-            "injuryTime": 2,
-            "team": {
-              "id": 1076,
-              "name": "Coventry City FC"
-            },
-            "player": {
-              "id": "espn-236912",
-              "name": "Gustavo Hamer"
-            },
-            "card": "YELLOW"
-          },
-          {
-            "minute": 90,
-            "injuryTime": 5,
-            "team": {
-              "id": 66,
-              "name": "Manchester United FC"
-            },
-            "player": {
-              "id": "espn-366781",
-              "name": "Patrick Dorgu"
-            },
-            "card": "YELLOW"
-          }
-        ]
-      },
-      {
-        "area": {
-          "id": 2072,
-          "name": "England",
-          "code": "ENG",
-          "flag": "https://crests.football-data.org/770.svg"
-        },
-        "competition": {
-          "id": 2021,
-          "name": "Premier League",
-          "code": "PL",
-          "type": "LEAGUE",
-          "emblem": "https://crests.football-data.org/PL.png"
-        },
-        "season": {
-          "id": 2502,
-          "startDate": "2026-08-21",
-          "endDate": "2027-05-30",
-          "currentMatchday": 14,
-          "winner": null
-        },
         "id": 560680,
         "utcDate": "2026-12-05T17:30:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T19:28:11Z",
+        "lastUpdated": "2026-12-05T00:20:29Z",
         "homeTeam": {
           "id": 351,
           "name": "Nottingham Forest FC",
@@ -12759,15 +12759,15 @@
           "crest": "https://crests.football-data.org/397.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
-            "away": 0
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 0,
-            "away": 0
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -12847,11 +12847,11 @@
         },
         "id": 560677,
         "utcDate": "2026-12-05T20:00:00Z",
-        "status": "IN_PLAY",
+        "status": "TIMED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T21:09:31Z",
+        "lastUpdated": "2026-12-05T00:20:29Z",
         "homeTeam": {
           "id": 402,
           "name": "Brentford FC",
@@ -12867,15 +12867,15 @@
           "crest": "https://crests.football-data.org/65.png"
         },
         "score": {
-          "winner": "AWAY_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -39363,11 +39363,11 @@
         },
         "id": 564772,
         "utcDate": "2026-12-05T13:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T01:32:00Z",
+        "lastUpdated": "2026-12-05T15:00:27Z",
         "homeTeam": {
           "id": 5335,
           "name": "Real Racing Club de Santander",
@@ -39383,15 +39383,15 @@
           "crest": "https://crests.football-data.org/560.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
           }
         },
         "odds": {
@@ -39507,11 +39507,11 @@
         },
         "id": 564777,
         "utcDate": "2026-12-05T15:15:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:28Z",
+        "lastUpdated": "2026-12-05T17:19:07Z",
         "homeTeam": {
           "id": 87,
           "name": "Rayo Vallecano de Madrid",
@@ -39527,15 +39527,15 @@
           "crest": "https://crests.football-data.org/88.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 1
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         "odds": {
@@ -39651,11 +39651,11 @@
         },
         "id": 564776,
         "utcDate": "2026-12-05T17:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:28Z",
+        "lastUpdated": "2026-12-05T19:28:11Z",
         "homeTeam": {
           "id": 94,
           "name": "Villarreal CF",
@@ -39671,15 +39671,15 @@
           "crest": "https://crests.football-data.org/92.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 3,
+            "away": 1
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
@@ -39812,11 +39812,11 @@
         },
         "id": 564773,
         "utcDate": "2026-12-05T20:00:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T00:20:28Z",
+        "lastUpdated": "2026-12-05T21:30:18Z",
         "homeTeam": {
           "id": 81,
           "name": "FC Barcelona",
@@ -39832,15 +39832,15 @@
           "crest": "https://crests.football-data.org/558.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         "odds": {
@@ -71078,11 +71078,11 @@
         },
         "id": 565875,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T16:33:15Z",
+        "lastUpdated": "2026-12-05T00:20:28Z",
         "homeTeam": {
           "id": 28,
           "name": "1. FC Union Berlin",
@@ -71098,15 +71098,15 @@
           "crest": "https://crests.football-data.org/7.png"
         },
         "score": {
-          "winner": "AWAY_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 1,
-            "away": 2
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 1,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -71235,11 +71235,11 @@
         },
         "id": 565877,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T16:30:03Z",
+        "lastUpdated": "2026-12-05T00:20:28Z",
         "homeTeam": {
           "id": 3,
           "name": "Bayer 04 Leverkusen",
@@ -71255,15 +71255,15 @@
           "crest": "https://crests.football-data.org/18.png"
         },
         "score": {
-          "winner": "HOME_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 3,
-            "away": 1
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -71393,11 +71393,11 @@
         },
         "id": 565879,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T16:31:07Z",
+        "lastUpdated": "2026-12-05T00:20:28Z",
         "homeTeam": {
           "id": 721,
           "name": "RB Leipzig",
@@ -71413,15 +71413,15 @@
           "crest": "https://crests.football-data.org/15.png"
         },
         "score": {
-          "winner": "AWAY_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 1,
-            "away": 3
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 1,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -71551,11 +71551,11 @@
         },
         "id": 565881,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T16:31:39Z",
+        "lastUpdated": "2026-12-05T00:20:28Z",
         "homeTeam": {
           "id": 17,
           "name": "SC Freiburg",
@@ -71571,15 +71571,15 @@
           "crest": "https://crests.football-data.org/2.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 1,
-            "away": 1
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 1,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -71707,11 +71707,11 @@
         },
         "id": 565883,
         "utcDate": "2026-12-05T14:30:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T16:27:23Z",
+        "lastUpdated": "2026-12-05T00:20:28Z",
         "homeTeam": {
           "id": 16,
           "name": "FC Augsburg",
@@ -71727,15 +71727,15 @@
           "crest": "https://crests.football-data.org/1.png"
         },
         "score": {
-          "winner": "HOME_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 2,
-            "away": 0
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 0,
-            "away": 0
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -71857,11 +71857,11 @@
         },
         "id": 565878,
         "utcDate": "2026-12-05T17:30:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 12,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T19:29:47Z",
+        "lastUpdated": "2026-12-05T00:20:28Z",
         "homeTeam": {
           "id": 19,
           "name": "Eintracht Frankfurt",
@@ -71877,15 +71877,15 @@
           "crest": "https://crests.football-data.org/12.png"
         },
         "score": {
-          "winner": "HOME_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 2,
-            "away": 1
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 1,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -105331,7 +105331,7 @@
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T21:10:34Z",
+        "lastUpdated": "2026-12-05T21:29:46Z",
         "homeTeam": {
           "id": 113,
           "name": "SSC Napoli",
@@ -138118,7 +138118,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T21:10:02Z",
+        "lastUpdated": "2026-12-05T21:30:18Z",
         "homeTeam": {
           "id": 548,
           "name": "AS Monaco FC",
@@ -138134,10 +138134,10 @@
           "crest": "https://crests.football-data.org/532.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": 1,
+            "home": 2,
             "away": 1
           },
           "halfTime": {
@@ -138184,7 +138184,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T21:10:35Z",
+        "lastUpdated": "2026-12-05T21:30:51Z",
         "homeTeam": {
           "id": 546,
           "name": "Racing Club de Lens",
@@ -138250,7 +138250,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T21:10:35Z",
+        "lastUpdated": "2026-12-05T21:30:51Z",
         "homeTeam": {
           "id": 576,
           "name": "RC Strasbourg Alsace",
@@ -138316,7 +138316,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T21:10:34Z",
+        "lastUpdated": "2026-12-05T21:30:51Z",
         "homeTeam": {
           "id": 1045,
           "name": "Paris FC",
@@ -168778,7 +168778,7 @@
         "matchday": 13,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T21:10:03Z",
+        "lastUpdated": "2026-12-05T21:22:51Z",
         "homeTeam": {
           "id": 5613,
           "name": "Sporting Clube de Braga",
@@ -168794,15 +168794,15 @@
           "crest": "https://crests.football-data.org/712.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": 1,
+            "home": 2,
             "away": 1
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 1
           }
         },
         "odds": {
@@ -202329,11 +202329,11 @@
         },
         "id": 558814,
         "utcDate": "2026-12-05T19:00:00Z",
-        "status": "IN_PLAY",
+        "status": "FINISHED",
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T21:10:35Z",
+        "lastUpdated": "2026-12-05T21:19:06Z",
         "homeTeam": {
           "id": 682,
           "name": "AZ",
@@ -202349,11 +202349,11 @@
           "crest": "https://crests.football-data.org/674.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
             "home": 1,
-            "away": 1
+            "away": 2
           },
           "halfTime": {
             "home": 0,
@@ -202369,6 +202369,162 @@
             "name": "Serdar Gözübüyük",
             "type": "REFEREE",
             "nationality": "Netherlands"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 9,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "scorer": {
+              "id": "espn-287279",
+              "name": "Sven Mijnans"
+            },
+            "assist": {
+              "id": "espn-340252",
+              "name": "Ruben Van Bommel"
+            }
+          },
+          {
+            "minute": 90,
+            "injuryTime": 1,
+            "type": "REGULAR",
+            "team": {
+              "id": 682,
+              "name": "AZ"
+            },
+            "scorer": {
+              "id": "espn-332465",
+              "name": "Mexx Meerdink"
+            },
+            "assist": {
+              "id": "espn-269610",
+              "name": "Peer Koopmeiners"
+            }
+          },
+          {
+            "minute": 90,
+            "injuryTime": 8,
+            "type": "OWN",
+            "team": {
+              "id": 682,
+              "name": "AZ"
+            },
+            "scorer": {
+              "id": "espn-248677",
+              "name": "Calvin Stengs"
+            },
+            "assist": null
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 33,
+            "injuryTime": null,
+            "team": {
+              "id": 682,
+              "name": "AZ"
+            },
+            "player": {
+              "id": "espn-150199",
+              "name": "Jordy Clasie"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 45,
+            "injuryTime": null,
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "player": {
+              "id": "espn-240965",
+              "name": "Guus Til"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 52,
+            "injuryTime": null,
+            "team": {
+              "id": 682,
+              "name": "AZ"
+            },
+            "player": {
+              "id": "espn-269610",
+              "name": "Peer Koopmeiners"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 54,
+            "injuryTime": null,
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "player": {
+              "id": "espn-174496",
+              "name": "Filip Kostic"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 85,
+            "injuryTime": null,
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "player": {
+              "id": "espn-266291",
+              "name": "Sergiño Dest"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 87,
+            "injuryTime": null,
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "player": {
+              "id": "espn-325410",
+              "name": "Esmir Bajraktarevic"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 3,
+            "team": {
+              "id": 682,
+              "name": "AZ"
+            },
+            "player": {
+              "id": "espn-299530",
+              "name": "Denso Kasius"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 5,
+            "team": {
+              "id": 682,
+              "name": "AZ"
+            },
+            "player": {
+              "id": "espn-190977",
+              "name": "Wesley Hoedt"
+            },
+            "card": "YELLOW"
           }
         ]
       },
@@ -202399,7 +202555,7 @@
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-05T21:10:35Z",
+        "lastUpdated": "2026-12-05T21:30:51Z",
         "homeTeam": {
           "id": 1920,
           "name": "Fortuna Sittard",
