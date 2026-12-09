@@ -224991,11 +224991,11 @@
         },
         "id": 575422,
         "utcDate": "2026-12-09T17:45:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T01:32:00Z",
+        "lastUpdated": "2026-12-09T19:46:50Z",
         "homeTeam": {
           "id": 90,
           "name": "Real Betis Balompié",
@@ -225011,15 +225011,15 @@
           "crest": "https://crests.football-data.org/7397.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
@@ -225151,11 +225151,11 @@
         },
         "id": 575423,
         "utcDate": "2026-12-09T17:45:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T01:32:00Z",
+        "lastUpdated": "2026-12-09T19:40:27Z",
         "homeTeam": {
           "id": 7509,
           "name": "ŠK Slovan Bratislava",
@@ -225171,15 +225171,15 @@
           "crest": "https://crests.football-data.org/1887.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 3
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
@@ -225282,11 +225282,11 @@
         },
         "id": 575280,
         "utcDate": "2026-12-09T20:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T01:32:00Z",
+        "lastUpdated": "2026-12-09T21:59:39Z",
         "homeTeam": {
           "id": 57,
           "name": "Arsenal FC",
@@ -225302,15 +225302,15 @@
           "crest": "https://crests.football-data.org/86.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 4
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 4
           }
         },
         "odds": {
@@ -225322,6 +225322,177 @@
             "name": "Sven Jablonski",
             "type": "REFEREE",
             "nationality": "Germany"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 2,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "scorer": {
+              "id": "espn-231388",
+              "name": "Kylian Mbappé"
+            },
+            "assist": {
+              "id": "espn-402479",
+              "name": "Yan Diomande"
+            }
+          },
+          {
+            "minute": 4,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "scorer": {
+              "id": "espn-402479",
+              "name": "Yan Diomande"
+            },
+            "assist": {
+              "id": "espn-285150",
+              "name": "Eduardo Camavinga"
+            }
+          },
+          {
+            "minute": 13,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 57,
+              "name": "Arsenal FC"
+            },
+            "scorer": {
+              "id": "espn-203669",
+              "name": "Martin Ødegaard"
+            },
+            "assist": {
+              "id": "espn-352758",
+              "name": "Myles Lewis-Skelly"
+            }
+          },
+          {
+            "minute": 19,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "scorer": {
+              "id": "espn-231388",
+              "name": "Kylian Mbappé"
+            },
+            "assist": {
+              "id": "espn-235818",
+              "name": "Federico Valverde"
+            }
+          },
+          {
+            "minute": 38,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 57,
+              "name": "Arsenal FC"
+            },
+            "scorer": {
+              "id": "espn-258906",
+              "name": "Viktor Gyökeres"
+            },
+            "assist": {
+              "id": "espn-238262",
+              "name": "Declan Rice"
+            }
+          },
+          {
+            "minute": 45,
+            "injuryTime": 3,
+            "type": "REGULAR",
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "scorer": {
+              "id": "espn-291281",
+              "name": "Jude Bellingham"
+            },
+            "assist": {
+              "id": "espn-356000",
+              "name": "Dean Huijsen"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 25,
+            "injuryTime": null,
+            "team": {
+              "id": 57,
+              "name": "Arsenal FC"
+            },
+            "player": {
+              "id": "espn-352758",
+              "name": "Myles Lewis-Skelly"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 41,
+            "injuryTime": null,
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "player": {
+              "id": "espn-265919",
+              "name": "Aurélien Tchouaméni"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 60,
+            "injuryTime": null,
+            "team": {
+              "id": 57,
+              "name": "Arsenal FC"
+            },
+            "player": {
+              "id": "espn-218522",
+              "name": "Bruno Guimarães"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 64,
+            "injuryTime": null,
+            "team": {
+              "id": 57,
+              "name": "Arsenal FC"
+            },
+            "player": {
+              "id": "espn-203669",
+              "name": "Martin Ødegaard"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 1,
+            "team": {
+              "id": 86,
+              "name": "Real Madrid CF"
+            },
+            "player": {
+              "id": "espn-213248",
+              "name": "Denzel Dumfries"
+            },
+            "card": "YELLOW"
           }
         ]
       },
@@ -225348,11 +225519,11 @@
         },
         "id": 575286,
         "utcDate": "2026-12-09T20:00:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T01:32:00Z",
+        "lastUpdated": "2026-12-09T22:00:43Z",
         "homeTeam": {
           "id": 4,
           "name": "Borussia Dortmund",
@@ -225368,15 +225539,15 @@
           "crest": "https://crests.football-data.org/108.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
@@ -225414,11 +225585,11 @@
         },
         "id": 575290,
         "utcDate": "2026-12-09T20:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T01:32:00Z",
+        "lastUpdated": "2026-12-09T22:00:43Z",
         "homeTeam": {
           "id": 674,
           "name": "PSV",
@@ -225434,15 +225605,15 @@
           "crest": "https://crests.football-data.org/78.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
@@ -225454,6 +225625,103 @@
             "name": "Halil Meler",
             "type": "REFEREE",
             "nationality": "Turkey"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 20,
+            "injuryTime": null,
+            "type": "PENALTY",
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "scorer": {
+              "id": "espn-166396",
+              "name": "Alejandro Grimaldo"
+            },
+            "assist": null
+          },
+          {
+            "minute": 85,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "scorer": {
+              "id": "espn-289120",
+              "name": "Ricardo Pepi"
+            },
+            "assist": null
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 19,
+            "injuryTime": null,
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "player": {
+              "id": "espn-277313",
+              "name": "Matej Kovár"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 38,
+            "injuryTime": null,
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "player": {
+              "id": "espn-340252",
+              "name": "Ruben Van Bommel"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 68,
+            "injuryTime": null,
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "player": {
+              "id": "espn-336634",
+              "name": "Pablo Barrios"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 71,
+            "injuryTime": null,
+            "team": {
+              "id": 78,
+              "name": "Club Atlético de Madrid"
+            },
+            "player": {
+              "id": "espn-323838",
+              "name": "Giuliano Simeone"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 4,
+            "team": {
+              "id": 674,
+              "name": "PSV"
+            },
+            "player": {
+              "id": "espn-266291",
+              "name": "Sergiño Dest"
+            },
+            "card": "YELLOW"
           }
         ]
       },
@@ -225480,11 +225748,11 @@
         },
         "id": 575295,
         "utcDate": "2026-12-09T20:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T01:32:00Z",
+        "lastUpdated": "2026-12-09T21:58:35Z",
         "homeTeam": {
           "id": 64,
           "name": "Liverpool FC",
@@ -225500,15 +225768,15 @@
           "crest": "https://crests.football-data.org/503.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
@@ -225520,6 +225788,146 @@
             "name": "Serdar Gözübüyük",
             "type": "REFEREE",
             "nationality": "Netherlands"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 60,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "scorer": {
+              "id": "espn-303748",
+              "name": "Florian Wirtz"
+            },
+            "assist": {
+              "id": "espn-328238",
+              "name": "Bradley Barcola"
+            }
+          },
+          {
+            "minute": 80,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 503,
+              "name": "FC Porto"
+            },
+            "scorer": {
+              "id": "espn-256909",
+              "name": "Pepê"
+            },
+            "assist": null
+          },
+          {
+            "minute": 89,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 503,
+              "name": "FC Porto"
+            },
+            "scorer": {
+              "id": "espn-292268",
+              "name": "Borja Sainz"
+            },
+            "assist": null
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 16,
+            "injuryTime": null,
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "player": {
+              "id": "espn-355980",
+              "name": "Jérémy Jacquet"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 39,
+            "injuryTime": null,
+            "team": {
+              "id": 503,
+              "name": "FC Porto"
+            },
+            "player": {
+              "id": "espn-223776",
+              "name": "Pablo Rosario"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 64,
+            "injuryTime": null,
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "player": {
+              "id": "espn-379588",
+              "name": "Rio Ngumoha"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 73,
+            "injuryTime": null,
+            "team": {
+              "id": 503,
+              "name": "FC Porto"
+            },
+            "player": {
+              "id": "espn-304965",
+              "name": "Jakub Kiwior"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 78,
+            "injuryTime": null,
+            "team": {
+              "id": 503,
+              "name": "FC Porto"
+            },
+            "player": {
+              "id": "espn-346111",
+              "name": "Alberto Costa"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": null,
+            "team": {
+              "id": 503,
+              "name": "FC Porto"
+            },
+            "player": {
+              "id": "espn-292268",
+              "name": "Borja Sainz"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": null,
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "player": {
+              "id": "espn-196876",
+              "name": "Alisson Becker"
+            },
+            "card": "YELLOW"
           }
         ]
       },
@@ -225546,11 +225954,11 @@
         },
         "id": 575315,
         "utcDate": "2026-12-09T20:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T01:32:00Z",
+        "lastUpdated": "2026-12-09T21:56:27Z",
         "homeTeam": {
           "id": 546,
           "name": "Racing Club de Lens",
@@ -225566,15 +225974,15 @@
           "crest": "https://crests.football-data.org/5721.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 4,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           }
         },
         "odds": {
@@ -225586,6 +225994,91 @@
             "name": "Danny Makkelie",
             "type": "REFEREE",
             "nationality": "Netherlands"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 20,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "scorer": {
+              "id": "espn-156898",
+              "name": "Florian Thauvin"
+            },
+            "assist": {
+              "id": "espn-215687",
+              "name": "Florian Sotoca"
+            }
+          },
+          {
+            "minute": 34,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "scorer": {
+              "id": "espn-364180",
+              "name": "Franjo Ivanovic"
+            },
+            "assist": {
+              "id": "espn-156898",
+              "name": "Florian Thauvin"
+            }
+          },
+          {
+            "minute": 61,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "scorer": {
+              "id": "espn-387061",
+              "name": "Andrija Bulatovic"
+            },
+            "assist": {
+              "id": "espn-156898",
+              "name": "Florian Thauvin"
+            }
+          },
+          {
+            "minute": 68,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 546,
+              "name": "Racing Club de Lens"
+            },
+            "scorer": {
+              "id": "espn-156898",
+              "name": "Florian Thauvin"
+            },
+            "assist": {
+              "id": "espn-233199",
+              "name": "Matthieu Udol"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 39,
+            "injuryTime": null,
+            "team": {
+              "id": 5721,
+              "name": "FK Bodø/Glimt"
+            },
+            "player": {
+              "id": "espn-269732",
+              "name": "Odin Bjørtuft"
+            },
+            "card": "YELLOW"
           }
         ]
       },
@@ -225612,11 +226105,11 @@
         },
         "id": 575317,
         "utcDate": "2026-12-09T20:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T01:32:00Z",
+        "lastUpdated": "2026-12-09T21:56:27Z",
         "homeTeam": {
           "id": 2016,
           "name": "LASK Linz",
@@ -225632,15 +226125,15 @@
           "crest": "https://crests.football-data.org/613.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
@@ -225652,6 +226145,137 @@
             "name": "João Pinheiro",
             "type": "REFEREE",
             "nationality": "Portugal"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 26,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 613,
+              "name": "Fenerbahçe SK"
+            },
+            "scorer": {
+              "id": "espn-248676",
+              "name": "Matteo Guendouzi"
+            },
+            "assist": null
+          },
+          {
+            "minute": 58,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 2016,
+              "name": "LASK Linz"
+            },
+            "scorer": {
+              "id": "espn-318956",
+              "name": "Samuel Adeniran"
+            },
+            "assist": {
+              "id": "espn-273480",
+              "name": "Robert Ljubicic"
+            }
+          },
+          {
+            "minute": 76,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 613,
+              "name": "Fenerbahçe SK"
+            },
+            "scorer": {
+              "id": "espn-276221",
+              "name": "Mason Greenwood"
+            },
+            "assist": {
+              "id": "espn-320982",
+              "name": "Archie Brown"
+            }
+          },
+          {
+            "minute": 83,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 2016,
+              "name": "LASK Linz"
+            },
+            "scorer": {
+              "id": "espn-37442",
+              "name": "Christoph Lang"
+            },
+            "assist": null
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 32,
+            "injuryTime": null,
+            "team": {
+              "id": 2016,
+              "name": "LASK Linz"
+            },
+            "player": {
+              "id": "espn-290638",
+              "name": "Melayro Bogarde"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 37,
+            "injuryTime": null,
+            "team": {
+              "id": 2016,
+              "name": "LASK Linz"
+            },
+            "player": {
+              "id": "espn-338948",
+              "name": "Alemão"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 45,
+            "injuryTime": null,
+            "team": {
+              "id": 2016,
+              "name": "LASK Linz"
+            },
+            "player": {
+              "id": "espn-365165",
+              "name": "Yvan Dibango"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 79,
+            "injuryTime": null,
+            "team": {
+              "id": 613,
+              "name": "Fenerbahçe SK"
+            },
+            "player": {
+              "id": "espn-248676",
+              "name": "Matteo Guendouzi"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": null,
+            "team": {
+              "id": 613,
+              "name": "Fenerbahçe SK"
+            },
+            "player": {
+              "id": "espn-320982",
+              "name": "Archie Brown"
+            },
+            "card": "YELLOW"
           }
         ]
       },
@@ -225678,11 +226302,11 @@
         },
         "id": 575322,
         "utcDate": "2026-12-09T20:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T01:32:00Z",
+        "lastUpdated": "2026-12-09T21:58:03Z",
         "homeTeam": {
           "id": 10,
           "name": "VfB Stuttgart",
@@ -225698,15 +226322,15 @@
           "crest": "https://crests.football-data.org/521.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
@@ -225718,6 +226342,92 @@
             "name": "Donatas Rumšas",
             "type": "REFEREE",
             "nationality": "Lithuania"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 3,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 521,
+              "name": "Lille OSC"
+            },
+            "scorer": {
+              "id": "espn-274277",
+              "name": "Ayase Ueda"
+            },
+            "assist": {
+              "id": "espn-400352",
+              "name": "Soriba Diaoune"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 41,
+            "injuryTime": null,
+            "team": {
+              "id": 10,
+              "name": "VfB Stuttgart"
+            },
+            "player": {
+              "id": "espn-266839",
+              "name": "Josha Vagnoman"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 44,
+            "injuryTime": null,
+            "team": {
+              "id": 10,
+              "name": "VfB Stuttgart"
+            },
+            "player": {
+              "id": "espn-259878",
+              "name": "Nikolas Nartey"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 72,
+            "injuryTime": null,
+            "team": {
+              "id": 521,
+              "name": "Lille OSC"
+            },
+            "player": {
+              "id": "espn-318577",
+              "name": "Nathan Ngoy"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 73,
+            "injuryTime": null,
+            "team": {
+              "id": 521,
+              "name": "Lille OSC"
+            },
+            "player": {
+              "id": "espn-340900",
+              "name": "Alexsandro"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 75,
+            "injuryTime": null,
+            "team": {
+              "id": 521,
+              "name": "Lille OSC"
+            },
+            "player": {
+              "id": "espn-250853",
+              "name": "Romain Perraud"
+            },
+            "card": "YELLOW"
           }
         ]
       },
