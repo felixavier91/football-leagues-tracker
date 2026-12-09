@@ -41455,11 +41455,11 @@
         },
         "id": 564698,
         "utcDate": "2026-12-09T19:00:00Z",
-        "status": "FINISHED",
+        "status": "TIMED",
         "matchday": 8,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-09T20:40:43Z",
+        "lastUpdated": "2026-12-09T00:20:33Z",
         "homeTeam": {
           "id": 87,
           "name": "Rayo Vallecano de Madrid",
@@ -41475,15 +41475,15 @@
           "crest": "https://crests.football-data.org/77.png"
         },
         "score": {
-          "winner": "AWAY_TEAM",
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
             "home": 0,
-            "away": 5
+            "away": 0
           },
           "halfTime": {
-            "home": 0,
-            "away": 2
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -225519,11 +225519,11 @@
         },
         "id": 575286,
         "utcDate": "2026-12-09T20:00:00Z",
-        "status": "IN_PLAY",
+        "status": "FINISHED",
         "matchday": 6,
         "stage": "LEAGUE_STAGE",
         "group": null,
-        "lastUpdated": "2026-12-09T22:00:43Z",
+        "lastUpdated": "2026-12-09T22:03:55Z",
         "homeTeam": {
           "id": 4,
           "name": "Borussia Dortmund",
@@ -225539,10 +225539,10 @@
           "crest": "https://crests.football-data.org/108.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": 1,
+            "home": 2,
             "away": 1
           },
           "halfTime": {
@@ -225559,6 +225559,110 @@
             "name": "Michael Oliver",
             "type": "REFEREE",
             "nationality": "England"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 44,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 108,
+              "name": "FC Internazionale Milano"
+            },
+            "scorer": {
+              "id": "espn-194748",
+              "name": "Federico Dimarco"
+            },
+            "assist": {
+              "id": "espn-219713",
+              "name": "Lautaro Martínez"
+            }
+          },
+          {
+            "minute": 63,
+            "injuryTime": null,
+            "type": "PENALTY",
+            "team": {
+              "id": 4,
+              "name": "Borussia Dortmund"
+            },
+            "scorer": {
+              "id": "espn-186381",
+              "name": "Serhou Guirassy"
+            },
+            "assist": null
+          },
+          {
+            "minute": 90,
+            "injuryTime": 5,
+            "type": "REGULAR",
+            "team": {
+              "id": 4,
+              "name": "Borussia Dortmund"
+            },
+            "scorer": {
+              "id": "espn-290639",
+              "name": "Maximilian Beier"
+            },
+            "assist": {
+              "id": "espn-291629",
+              "name": "Fábio Silva"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 42,
+            "injuryTime": null,
+            "team": {
+              "id": 108,
+              "name": "FC Internazionale Milano"
+            },
+            "player": {
+              "id": "espn-214562",
+              "name": "Manuel Akanji"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 45,
+            "injuryTime": 2,
+            "team": {
+              "id": 4,
+              "name": "Borussia Dortmund"
+            },
+            "player": {
+              "id": "espn-240912",
+              "name": "Joey Veerman"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 60,
+            "injuryTime": null,
+            "team": {
+              "id": 108,
+              "name": "FC Internazionale Milano"
+            },
+            "player": {
+              "id": "espn-240533",
+              "name": "Josep Martínez"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 63,
+            "injuryTime": null,
+            "team": {
+              "id": 108,
+              "name": "FC Internazionale Milano"
+            },
+            "player": {
+              "id": "espn-204441",
+              "name": "Nicolò Barella"
+            },
+            "card": "YELLOW"
           }
         ]
       },
