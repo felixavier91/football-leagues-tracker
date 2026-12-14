@@ -113153,11 +113153,11 @@
         },
         "id": 558497,
         "utcDate": "2026-12-14T17:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 15,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-14T00:21:02Z",
+        "lastUpdated": "2026-12-14T19:27:48Z",
         "homeTeam": {
           "id": 102,
           "name": "Atalanta BC",
@@ -113173,15 +113173,15 @@
           "crest": "https://crests.football-data.org/107.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 3,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         "odds": {
@@ -113193,6 +113193,81 @@
             "name": "Luca Pairetto",
             "type": "REFEREE",
             "nationality": "Italy"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 28,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 102,
+              "name": "Atalanta BC"
+            },
+            "scorer": {
+              "id": "espn-237435",
+              "name": "Eljif Elmas"
+            },
+            "assist": null
+          },
+          {
+            "minute": 56,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 102,
+              "name": "Atalanta BC"
+            },
+            "scorer": {
+              "id": "espn-258158",
+              "name": "Nikola Krstovic"
+            },
+            "assist": null
+          },
+          {
+            "minute": 90,
+            "injuryTime": 1,
+            "type": "REGULAR",
+            "team": {
+              "id": 102,
+              "name": "Atalanta BC"
+            },
+            "scorer": {
+              "id": "espn-233140",
+              "name": "Gianluca Scamacca"
+            },
+            "assist": {
+              "id": "espn-118279",
+              "name": "Jon Rowe"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 31,
+            "injuryTime": null,
+            "team": {
+              "id": 107,
+              "name": "Genoa CFC"
+            },
+            "player": {
+              "id": "espn-306935",
+              "name": "Mario Mitaj"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 45,
+            "injuryTime": 1,
+            "team": {
+              "id": 102,
+              "name": "Atalanta BC"
+            },
+            "player": {
+              "id": "espn-309812",
+              "name": "Giorgio Scalvini"
+            },
+            "card": "YELLOW"
           }
         ]
       },
