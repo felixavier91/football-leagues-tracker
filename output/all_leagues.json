@@ -78088,11 +78088,11 @@
         },
         "id": 565894,
         "utcDate": "2026-12-18T19:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 14,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-18T00:20:28Z",
+        "lastUpdated": "2026-12-18T21:27:48Z",
         "homeTeam": {
           "id": 5,
           "name": "FC Bayern München",
@@ -78108,15 +78108,15 @@
           "crest": "https://crests.football-data.org/12.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         "odds": {
@@ -78129,7 +78129,44 @@
             "type": "REFEREE",
             "nationality": "Germany"
           }
-        ]
+        ],
+        "goals": [
+          {
+            "minute": 13,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 5,
+              "name": "FC Bayern München"
+            },
+            "scorer": {
+              "id": "espn-257390",
+              "name": "Luis Díaz"
+            },
+            "assist": {
+              "id": "espn-236721",
+              "name": "Alphonso Davies"
+            }
+          },
+          {
+            "minute": 66,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 5,
+              "name": "FC Bayern München"
+            },
+            "scorer": {
+              "id": "espn-222793",
+              "name": "Dayot Upamecano"
+            },
+            "assist": {
+              "id": "espn-324660",
+              "name": "Tom Bischof"
+            }
+          }
+        ],
+        "bookings": []
       },
       {
         "area": {
@@ -113684,11 +113721,11 @@
         },
         "id": 558482,
         "utcDate": "2026-12-18T17:30:00Z",
-        "status": "IN_PLAY",
+        "status": "TIMED",
         "matchday": 16,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-18T17:39:00Z",
+        "lastUpdated": "2026-12-18T00:20:29Z",
         "homeTeam": {
           "id": 470,
           "name": "Frosinone Calcio",
@@ -113704,11 +113741,11 @@
           "crest": "https://crests.football-data.org/110.png"
         },
         "score": {
-          "winner": "DRAW",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
-            "away": 0
+            "home": null,
+            "away": null
           },
           "halfTime": {
             "home": null,
@@ -113784,7 +113821,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 206189,
+            "name": "Juan Luca Sacchi",
+            "type": "REFEREE",
+            "nationality": "Italy"
+          }
+        ]
       },
       {
         "area": {
@@ -215569,11 +215613,11 @@
         },
         "id": 558794,
         "utcDate": "2026-12-18T19:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-18T00:20:28Z",
+        "lastUpdated": "2026-12-18T20:56:52Z",
         "homeTeam": {
           "id": 1912,
           "name": "Telstar 1963",
@@ -215589,15 +215633,15 @@
           "crest": "https://crests.football-data.org/672.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           }
         },
         "odds": {
@@ -215609,6 +215653,70 @@
             "name": "Alex Bos",
             "type": "REFEREE",
             "nationality": "Netherlands"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 20,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 1912,
+              "name": "Telstar 1963"
+            },
+            "scorer": {
+              "id": "espn-324448",
+              "name": "Rui Mendes"
+            },
+            "assist": {
+              "id": "espn-306445",
+              "name": "Patrick Brouwer"
+            }
+          },
+          {
+            "minute": 23,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 1912,
+              "name": "Telstar 1963"
+            },
+            "scorer": {
+              "id": "espn-179181",
+              "name": "Marvin Peersman"
+            },
+            "assist": {
+              "id": "espn-306445",
+              "name": "Patrick Brouwer"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 65,
+            "injuryTime": null,
+            "team": {
+              "id": 672,
+              "name": "Willem II Tilburg"
+            },
+            "player": {
+              "id": "espn-208840",
+              "name": "Hidde ter Avest"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 71,
+            "injuryTime": null,
+            "team": {
+              "id": 672,
+              "name": "Willem II Tilburg"
+            },
+            "player": {
+              "id": "espn-307375",
+              "name": "Calvin Twigt"
+            },
+            "card": "YELLOW"
           }
         ]
       },
