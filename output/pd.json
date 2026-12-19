@@ -10678,11 +10678,11 @@
       },
       "id": 564791,
       "utcDate": "2026-12-19T15:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T00:20:32Z",
+      "lastUpdated": "2026-12-19T16:00:20Z",
       "homeTeam": {
         "id": 95,
         "name": "Valencia CF",
@@ -10698,11 +10698,11 @@
         "crest": "https://crests.football-data.org/80.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -10778,7 +10778,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 215612,
+          "name": "Manuel Orellana Cid",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ]
     },
     {
       "area": {
