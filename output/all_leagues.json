@@ -17920,11 +17920,11 @@
         },
         "id": 560710,
         "utcDate": "2026-12-26T17:30:00Z",
-        "status": "IN_PLAY",
+        "status": "FINISHED",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-26T18:50:28Z",
+        "lastUpdated": "2026-12-26T19:30:28Z",
         "homeTeam": {
           "id": 322,
           "name": "Hull City AFC",
@@ -17940,10 +17940,10 @@
           "crest": "https://crests.football-data.org/64.png"
         },
         "score": {
-          "winner": "AWAY_TEAM",
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
+            "home": 1,
             "away": 1
           },
           "halfTime": {
@@ -17960,6 +17960,96 @@
             "name": "Darren England",
             "type": "REFEREE",
             "nationality": "England"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 45,
+            "injuryTime": 1,
+            "type": "REGULAR",
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "scorer": {
+              "id": "espn-249299",
+              "name": "Alexis Mac Allister"
+            },
+            "assist": {
+              "id": "espn-257206",
+              "name": "Dominik Szoboszlai"
+            }
+          },
+          {
+            "minute": 60,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 322,
+              "name": "Hull City AFC"
+            },
+            "scorer": {
+              "id": "espn-168424",
+              "name": "John Egan"
+            },
+            "assist": {
+              "id": "espn-250478",
+              "name": "Sorba Thomas"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 38,
+            "injuryTime": null,
+            "team": {
+              "id": 322,
+              "name": "Hull City AFC"
+            },
+            "player": {
+              "id": "espn-311173",
+              "name": "Brooke Norton-Cuffy"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 77,
+            "injuryTime": null,
+            "team": {
+              "id": 322,
+              "name": "Hull City AFC"
+            },
+            "player": {
+              "id": "espn-249851",
+              "name": "Regan Slater"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 82,
+            "injuryTime": null,
+            "team": {
+              "id": 64,
+              "name": "Liverpool FC"
+            },
+            "player": {
+              "id": "espn-323110",
+              "name": "Milos Kerkez"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 90,
+            "injuryTime": 2,
+            "team": {
+              "id": 322,
+              "name": "Hull City AFC"
+            },
+            "player": {
+              "id": "espn-303338",
+              "name": "Lucas Gourna-Douath"
+            },
+            "card": "YELLOW"
           }
         ]
       },
