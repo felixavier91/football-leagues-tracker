@@ -18207,11 +18207,11 @@
         },
         "id": 560706,
         "utcDate": "2026-12-27T14:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-27T01:32:00Z",
+        "lastUpdated": "2026-12-27T16:00:52Z",
         "homeTeam": {
           "id": 1076,
           "name": "Coventry City FC",
@@ -18227,15 +18227,15 @@
           "crest": "https://crests.football-data.org/61.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 3
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
@@ -18410,11 +18410,11 @@
         },
         "id": 560703,
         "utcDate": "2026-12-27T16:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-27T00:20:30Z",
+        "lastUpdated": "2026-12-27T18:28:36Z",
         "homeTeam": {
           "id": 66,
           "name": "Manchester United FC",
@@ -18430,15 +18430,15 @@
           "crest": "https://crests.football-data.org/351.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
@@ -18450,6 +18450,93 @@
             "name": "Andy Madley",
             "type": "REFEREE",
             "nationality": "England"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 47,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "scorer": {
+              "id": "espn-193297",
+              "name": "Youri Tielemans"
+            },
+            "assist": null
+          },
+          {
+            "minute": 51,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "scorer": {
+              "id": "espn-230945",
+              "name": "Marcus Rashford"
+            },
+            "assist": {
+              "id": "espn-124091",
+              "name": "Bruno Fernandes"
+            }
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 28,
+            "injuryTime": null,
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "player": {
+              "id": "espn-124091",
+              "name": "Bruno Fernandes"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 49,
+            "injuryTime": null,
+            "team": {
+              "id": 351,
+              "name": "Nottingham Forest FC"
+            },
+            "player": {
+              "id": "espn-307114",
+              "name": "Liam Delap"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 54,
+            "injuryTime": null,
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC"
+            },
+            "player": {
+              "id": "espn-157073",
+              "name": "Harry Maguire"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 54,
+            "injuryTime": null,
+            "team": {
+              "id": 351,
+              "name": "Nottingham Forest FC"
+            },
+            "player": {
+              "id": "espn-343964",
+              "name": "Ousmane Diomande"
+            },
+            "card": "YELLOW"
           }
         ]
       },
