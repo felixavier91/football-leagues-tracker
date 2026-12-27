@@ -18207,11 +18207,11 @@
         },
         "id": 560706,
         "utcDate": "2026-12-27T14:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-27T01:32:00Z",
+        "lastUpdated": "2026-12-27T16:00:52Z",
         "homeTeam": {
           "id": 1076,
           "name": "Coventry City FC",
@@ -18227,15 +18227,15 @@
           "crest": "https://crests.football-data.org/61.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 3
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
@@ -18410,11 +18410,11 @@
         },
         "id": 560703,
         "utcDate": "2026-12-27T16:30:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-27T00:20:30Z",
+        "lastUpdated": "2026-12-27T17:22:28Z",
         "homeTeam": {
           "id": 66,
           "name": "Manchester United FC",
@@ -18430,15 +18430,15 @@
           "crest": "https://crests.football-data.org/351.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
@@ -18510,7 +18510,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11520,
+            "name": "Paul Tierney",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -161721,11 +161728,11 @@
         },
         "id": 567395,
         "utcDate": "2026-12-27T15:30:00Z",
-        "status": "IN_PLAY",
+        "status": "FINISHED",
         "matchday": 16,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-27T17:00:04Z",
+        "lastUpdated": "2026-12-27T17:29:56Z",
         "homeTeam": {
           "id": 5530,
           "name": "CD Santa Clara",
@@ -161744,7 +161751,7 @@
           "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": 2,
+            "home": 4,
             "away": 0
           },
           "halfTime": {
@@ -161761,6 +161768,140 @@
             "name": "Miguel Nogueira",
             "type": "REFEREE",
             "nationality": "Portugal"
+          }
+        ],
+        "goals": [
+          {
+            "minute": 43,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "scorer": {
+              "id": "espn-306663",
+              "name": "Pedro Ferreira"
+            },
+            "assist": {
+              "id": "espn-374766",
+              "name": "Fernando"
+            }
+          },
+          {
+            "minute": 58,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "scorer": {
+              "id": "espn-374766",
+              "name": "Fernando"
+            },
+            "assist": {
+              "id": "espn-5336519",
+              "name": "Edgar Antunes"
+            }
+          },
+          {
+            "minute": 68,
+            "injuryTime": null,
+            "type": "REGULAR",
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "scorer": {
+              "id": "espn-141692",
+              "name": "Pedro Pacheco"
+            },
+            "assist": {
+              "id": "espn-338644",
+              "name": "Brenner"
+            }
+          },
+          {
+            "minute": 85,
+            "injuryTime": null,
+            "type": "OWN",
+            "team": {
+              "id": 9136,
+              "name": "CF Estrela da Amadora"
+            },
+            "scorer": {
+              "id": "espn-297764",
+              "name": "Luan Patrick"
+            },
+            "assist": null
+          }
+        ],
+        "bookings": [
+          {
+            "minute": 12,
+            "injuryTime": null,
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "player": {
+              "id": "espn-141692",
+              "name": "Pedro Pacheco"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 25,
+            "injuryTime": null,
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "player": {
+              "id": "espn-3100806",
+              "name": "Emanuel Moreira"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 48,
+            "injuryTime": null,
+            "team": {
+              "id": 9136,
+              "name": "CF Estrela da Amadora"
+            },
+            "player": {
+              "id": "espn-342146",
+              "name": "Stefan Lekovic"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 56,
+            "injuryTime": null,
+            "team": {
+              "id": 9136,
+              "name": "CF Estrela da Amadora"
+            },
+            "player": {
+              "id": "espn-208850",
+              "name": "Joan Jordán"
+            },
+            "card": "YELLOW"
+          },
+          {
+            "minute": 76,
+            "injuryTime": null,
+            "team": {
+              "id": 5530,
+              "name": "CD Santa Clara"
+            },
+            "player": {
+              "id": "espn-256866",
+              "name": "Guilherme Romão"
+            },
+            "card": "YELLOW"
           }
         ]
       },
