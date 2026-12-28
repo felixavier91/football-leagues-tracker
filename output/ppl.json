@@ -8910,7 +8910,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-28T18:40:20Z",
+      "lastUpdated": "2026-12-28T19:10:12Z",
       "homeTeam": {
         "id": 5575,
         "name": "CS Marítimo",
@@ -8933,8 +8933,8 @@
           "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
@@ -8972,11 +8972,11 @@
       },
       "id": 567398,
       "utcDate": "2026-12-28T18:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-28T00:20:29Z",
+      "lastUpdated": "2026-12-28T19:10:12Z",
       "homeTeam": {
         "id": 5533,
         "name": "Gil Vicente FC",
@@ -8992,11 +8992,11 @@
         "crest": "https://crests.football-data.org/712.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -9072,7 +9072,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 38806,
+          "name": "João Pinheiro",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ]
     },
     {
       "area": {
